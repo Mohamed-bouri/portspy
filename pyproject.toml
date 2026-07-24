@@ -1,0 +1,9 @@
+[project]
+name = "portspy"
+version = "2.0.0"
+description = "Advanced Network Port & Process Auditor"
+requires-python = ">=3.8"
+dependencies = ["psutil>=5.9.0"]
+
+[project.scripts]
+portspy = "portspy:main"
