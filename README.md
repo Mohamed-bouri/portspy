@@ -369,6 +369,9 @@ portspy/
 ├── README.md           # This file
 └── tests/              # Test suite (optional)
     └── test_portspy.py
+└── scrns/
+    └── 2026-07-24_110115.jpg
+    └── 2026-07-24_110151.jpg
 ```
 
 ---
