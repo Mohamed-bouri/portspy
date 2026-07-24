@@ -62,7 +62,7 @@ A professional CLI tool for auditing local network ports, mapping them to proces
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/portspy.git
+git clone https://github.com/Mohamed-bouri/portspy.git
 cd portspy
 pip install -r requirements.txt
 python portspy.py --help
